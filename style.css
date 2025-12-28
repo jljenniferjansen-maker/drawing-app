@@ -1,0 +1,76 @@
+body,
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+}
+
+.homepage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #B3E5Fc;
+    height: 100vh;
+    text-align: center;
+}
+
+.homepage h1 {
+    color: #D3D3D3;
+    font-size: 3em;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin-bottom: 50px;
+}
+
+.start-btn {
+    padding: 15px 50px;
+    background-color: #A5D6A7;
+    color: white;
+    border: none;
+    border-radius: none;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.canvas-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #F0F0F0;
+    height: 100vh;
+}
+
+#color-picker {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.color-box {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border: 2px solid #555;
+}
+
+#tools {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.tool-btn {
+    padding: 10px;
+    cursor: pointer;
+    border: 2px solid #555;
+    border-radius: 5px;
+    background-color: white;
+}
+
+#drawing-canvas {
+    border: 2px solid #555;
+    background-color: white;
+    touch-action: none;
+}
